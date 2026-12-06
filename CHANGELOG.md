@@ -4,6 +4,15 @@ What changed in each version of PenPilot. Installers are on the
 [releases page](https://github.com/Ava-AgentOne/penpilot-releases/releases); the test guide
 for each step is in [`docs/test-guides/`](docs/test-guides/).
 
+## 1.0.6 (2026-12-06)
+
+Security update; PenPilot works exactly as in 1.0.5.
+
+- **Electron 44.12.1** (was 44.10.0): eight rounds of fixes backported from Chromium, V8 and
+  the other engines Electron bundles, plus two of Electron's own: it no longer trusts
+  certificates from eMudhra's revoked RSA intermediates (44.11.2), and requests that workers
+  make on PenPilot's `app://` scheme now go through PenPilot's handler (44.11.5).
+
 ## 1.0.5 (2026-10-30)
 
 Security update; PenPilot works exactly as in 1.0.4.

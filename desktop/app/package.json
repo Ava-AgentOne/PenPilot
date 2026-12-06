@@ -1,7 +1,7 @@
 {
   "name": "penpilot",
   "productName": "PenPilot",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Standalone app for the AxiDraw V3 pen plotter",
   "author": "Ava-AgentOne",
   "license": "AGPL-3.0-only",
